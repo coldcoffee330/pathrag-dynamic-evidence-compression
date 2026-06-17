@@ -1,0 +1,30 @@
+{
+  "dataset": "UltraDomain Biology",
+  "question_file": "/home/ubuntu/llm/zh/PathRAG/processed_dataset/biology/biology_qa_test.jsonl",
+  "sample_selection": "first_60_records_in_current_file_order",
+  "effective_sample_count": 60,
+  "dataset_cleaning": "performed manually before benchmark execution; no automatic exclusion in code",
+  "working_dir": "/home/ubuntu/llm/zh/PathRAG/data",
+  "mode": "hybrid",
+  "top_k": 60,
+  "response_type": "Multiple Paragraphs",
+  "concurrency": 4,
+  "phases": ["baseline", "compression"],
+  "retrieval_reuse": {
+    "baseline_runs_retrieval": true,
+    "compression_reuses_baseline_raw_context": true,
+    "compression_reuses_baseline_query_and_retrieval_time": true
+  },
+  "judge": {
+    "primary": "mean_quality",
+    "auxiliary": "score_based_half_tie_win_rate",
+    "tie_threshold": 0.15,
+    "pairwise": false
+  },
+  "figures": [
+    "boxplot_quality.png",
+    "boxplot_prompt_tokens.png",
+    "boxplot_e2e_ttft.png",
+    "e2e_ttft_breakdown_mean.png"
+  ]
+}

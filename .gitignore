@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+.DS_Store
+
+# Local recovery and diagnostic artifacts generated during a run.
+results/**/baseline_checkpoint.jsonl
+results/**/details/
+results/**/compression_diagnostics/

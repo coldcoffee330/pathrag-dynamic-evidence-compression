@@ -1,0 +1,6 @@
+openai
+numpy
+pandas
+matplotlib
+tqdm
+tiktoken
